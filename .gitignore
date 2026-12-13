@@ -1,0 +1,11 @@
+*.aml
+*.zip
+*.log
+*.kext/
+*.efi
+*.command.txt
+config.plist
+EFI/
+.DS_Store
+TM2117-*.txt
+__pycache__/
